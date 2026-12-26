@@ -1,2 +1,2 @@
 # psp2DebugShell
-Allow you to debug/kill the shell
+Allow you to debug/kill any system apps
